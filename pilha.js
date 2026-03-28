@@ -26,7 +26,15 @@ class Pilha {
         return this.inicio.valor; 
     }
 
-    
+    size() {
+        let contador = 0;
+        let atual = this.inicio;
+        while (atual) {
+            contador++;
+            atual = atual.proximo;
+        }        
+        return contador;  
+        }
 
 }
 
@@ -46,5 +54,9 @@ pilha.pop();
 console.log("DEPOIS",pilha)
 
 pilha.peek();
+
+console.log("DEPOIS",pilha)
+
+pilha.size();
 
 console.log("DEPOIS",pilha)
