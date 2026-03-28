@@ -23,8 +23,10 @@ class Pilha {
     }
 
     peek() {
-    
+        return this.inicio.valor; 
     }
+
+    
 
 }
 
